@@ -147,8 +147,8 @@ const rgbeloader = new RGBELoader();
 
 rgbeloader.load(
   //'./textures/environmentMap/symmetrical_garden_02_4k.hdr',
-  "./textures/environmentMap/golden_bay_4k.hdr",
-  //'./textures/environmentMap/2k.hdr',
+  //"./textures/environmentMap/golden_bay_4k.hdr",
+  './textures/environmentMap/2k.hdr',
   //'./textures/environmentMap/german_town_street_4k.hdr',
   //"./textures/environmentMap/moon_lab_4k.hdr",
   (environmentMap) => {
